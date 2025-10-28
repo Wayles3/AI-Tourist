@@ -1,0 +1,5 @@
+{
+  "name": "AI Photo Tourist",
+  "description": "Upload a photo of a landmark to get its history identified, researched, and narrated by AI. An AR-style experience for your travels.",
+  "requestFramePermissions": []
+}
